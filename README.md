@@ -1,6 +1,6 @@
 # PeakAlignment
 
-**PeakAlignment** is a C# program designed to identify overlapping genomic peaks across multiple datasets. It supports dynamic configuration through a JSON file and outputs results in tab-delimited format. The program is flexible, allowing users to specify input files, output directories, and target groups for analysis. Currently supports 4-way overlap, plans to extend functionality.
+**PeakAlignment** is a C# program designed to identify overlapping genomic peaks across multiple datasets. It supports dynamic configuration through a JSON file and outputs results in csv format. The program is flexible, allowing users to specify input files, output directories, and target groups for analysis. Currently supports 4-way overlap, plans to extend functionality.
 
 ---
 
