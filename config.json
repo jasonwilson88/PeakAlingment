@@ -1,0 +1,8 @@
+{
+    "InputFileList": "/Path/to/PeakCalls.txt",
+    "OutputDirectory": "Path/to/OutputDirectory",
+    "TargetGroups": {
+        "Antibody1": ["Antibody_Rep", "Antibody_Rep"],
+        "Antibody2": ["Antibody_Rep", "Antibody_Rep"]
+    }
+}
